@@ -1,4 +1,4 @@
-### [Home](Home)
+## [Home](Home)
 
 ## Contents:
   - ### [How to install](How-to-install)
