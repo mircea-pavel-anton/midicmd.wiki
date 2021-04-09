@@ -67,6 +67,10 @@ Available options:
 
 <br>
 
+### What is MiDi feedback?
+
+Some devices, such as the Novation Launchpad, can respond to incoming MiDi events by lighting up the LEDs under each key/button. In that case, it may be useful to enable midi feedback so that all the keys that have macros assigned to them light up.
+
 --- 
 
 > Note: All commands support the UNIX style options too, so `list` can be replaced by `ls`, `remove` by `rm` and `status` by `ps`.
