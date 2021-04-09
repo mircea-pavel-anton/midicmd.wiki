@@ -7,6 +7,8 @@ The program has 4 main commands:
 
 > Note: All commands support `help` as an `[OPTION]`. Run that for a quick summary on what are all the available options.
 
+<br>
+
 ## `midicmd [OPTION]`
 
 Running this command provides you with a way to manage the `midicmd` service itself.
@@ -25,6 +27,8 @@ The available options are:
 
 > Note: the `enable` and `disable` commands are wrappers for `systemctl enable/disable midicmd.service`
 
+<br>
+
 ## `midicmd device [OPTION]`
 
 This command provides you with the means to handle all the connected MiDi devices.
@@ -37,6 +41,8 @@ The available options are:
     For example, if you just ran `midicmd device list`, you can run `midicmd device set 2` to bind to the second device, instead of `midicmd device set` to not get all the devices printed again.
 - `status`: will print out the device this program is currently bound to
 
+<br>
+
 ## `midicmd command [OPTION]`
 
 This command provides you with a way to handle macros, such as adding and removing them from the config file.
@@ -47,6 +53,8 @@ Available options:
 - `list`: Will print out all the macros you configured so far
 - *`remove`: Will run you through the wizard to remove an already assigned macro
 
+<br>
+
 ## `midicmd feedback [OPTION]`
 
 This command turns on/off the midi feedback in the config file.
@@ -56,6 +64,10 @@ Available options:
 - *`enable`: enables midi feedback
 - *`disable`: disables midi feedback
 - `status`: Shows the current status of midi feedback
+
+<br>
+
+--- 
 
 > Note: All commands support the UNIX style options too, so `list` can be replaced by `ls`, `remove` by `rm` and `status` by `ps`.
 
